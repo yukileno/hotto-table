@@ -1,0 +1,420 @@
+{
+  "schema": 1,
+  "id": "decor_vase_c01",
+  "title": "vase",
+  "size_m": [
+    0.06581,
+    0.14967,
+    0.06572
+  ],
+  "bounds": {
+    "min": [
+      -0.03291,
+      0.0,
+      -0.03286
+    ],
+    "max": [
+      0.03291,
+      0.14967,
+      0.03286
+    ]
+  },
+  "triangles": 3480,
+  "source_triangles": 3480,
+  "physics": {
+    "mass_kg": 0.8206,
+    "static_friction": 0.4,
+    "dynamic_friction": 0.4,
+    "restitution": 0.05,
+    "center_of_mass": [
+      -0.0,
+      0.05361,
+      -0.0
+    ],
+    "source": "usd"
+  },
+  "solidity": 0.461,
+  "colliders": [
+    {
+      "type": "box",
+      "center": [
+        -0.00017,
+        0.01146,
+        -0.00011
+      ],
+      "half_extents": [
+        0.03274,
+        0.01146,
+        0.0187
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.03057,
+        0.0873,
+        -0.0
+      ],
+      "half_extents": [
+        0.00234,
+        0.06237,
+        0.01686
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.02057,
+        0.07483,
+        -0.02116
+      ],
+      "half_extents": [
+        0.00636,
+        0.07483,
+        0.00233
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.02065,
+        0.07483,
+        0.02093
+      ],
+      "half_extents": [
+        0.00644,
+        0.07483,
+        0.00233
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.0259,
+        0.0873,
+        -0.01277
+      ],
+      "half_extents": [
+        0.00232,
+        0.06237,
+        0.00602
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.0259,
+        0.0873,
+        0.01265
+      ],
+      "half_extents": [
+        0.00232,
+        0.06237,
+        0.0059
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.0139,
+        0.07483,
+        -0.02584
+      ],
+      "half_extents": [
+        0.00905,
+        0.07483,
+        0.00234
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.01402,
+        0.07483,
+        0.02562
+      ],
+      "half_extents": [
+        0.00917,
+        0.07483,
+        0.00233
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.0228,
+        0.0872,
+        -0.01789
+      ],
+      "half_extents": [
+        0.001,
+        0.06227,
+        0.001
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.02291,
+        0.0872,
+        0.01775
+      ],
+      "half_extents": [
+        0.001,
+        0.06227,
+        0.001
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.0,
+        0.07483,
+        -0.03053
+      ],
+      "half_extents": [
+        0.01687,
+        0.07483,
+        0.00233
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.0,
+        0.07483,
+        0.03029
+      ],
+      "half_extents": [
+        0.01726,
+        0.07483,
+        0.00233
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00638,
+        0.01146,
+        -0.02116
+      ],
+      "half_extents": [
+        0.02055,
+        0.01146,
+        0.00233
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00646,
+        0.01146,
+        0.02093
+      ],
+      "half_extents": [
+        0.02062,
+        0.01146,
+        0.00234
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00906,
+        0.01146,
+        -0.02584
+      ],
+      "half_extents": [
+        0.01388,
+        0.01146,
+        0.00234
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00919,
+        0.01146,
+        0.02562
+      ],
+      "half_extents": [
+        0.014,
+        0.01146,
+        0.00233
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.0,
+        0.07533,
+        0.03274
+      ],
+      "half_extents": [
+        0.00392,
+        0.07385,
+        0.001
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.0149,
+        0.0873,
+        -0.02584
+      ],
+      "half_extents": [
+        0.00804,
+        0.06237,
+        0.00234
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.01554,
+        0.0873,
+        0.02562
+      ],
+      "half_extents": [
+        0.00766,
+        0.06237,
+        0.00233
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.02198,
+        0.0873,
+        -0.02117
+      ],
+      "half_extents": [
+        0.00494,
+        0.06237,
+        0.00233
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.0222,
+        0.0873,
+        0.02093
+      ],
+      "half_extents": [
+        0.00488,
+        0.06237,
+        0.00233
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.02587,
+        0.0873,
+        -0.0165
+      ],
+      "half_extents": [
+        0.00381,
+        0.06237,
+        0.00233
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.02605,
+        0.0873,
+        0.01624
+      ],
+      "half_extents": [
+        0.00376,
+        0.06237,
+        0.00232
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.02891,
+        0.0873,
+        -0.00947
+      ],
+      "half_extents": [
+        0.00359,
+        0.06237,
+        0.00467
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.029,
+        0.0873,
+        0.00923
+      ],
+      "half_extents": [
+        0.00355,
+        0.06237,
+        0.00466
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.03076,
+        0.0873,
+        -0.00013
+      ],
+      "half_extents": [
+        0.00215,
+        0.06237,
+        0.00465
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.03274,
+        0.01212,
+        0.0
+      ],
+      "half_extents": [
+        0.001,
+        0.01079,
+        0.00439
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "m_trans__glass__misc_vase_c01",
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": [
+        "roughness"
+      ]
+    }
+  ],
+  "license": {
+    "id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "author": "NVIDIA",
+    "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/c87614185fef57102b9c9dc1d44b5fa7a2a5d844/decor_vase_c01",
+    "package_id": "simready.hf.nvidia.simready-assets.decor_vase_c01.2026.11.09_174205682904",
+    "changes": [
+      "converted from OpenUSD to glTF 2.0",
+      "textures reduced to 512 px where available, otherwise at most 512 px",
+      "parts merged, origin moved to the base, collision shapes generated"
+    ],
+    "attribution": "\"decor_vase_c01\" by NVIDIA, from NVIDIA SimReady Assets, licensed under CC BY 4.0. Changes: converted from OpenUSD to glTF 2.0; textures reduced to 512 px where available, otherwise at most 512 px; parts merged, origin moved to the base, collision shapes generated."
+  }
+}

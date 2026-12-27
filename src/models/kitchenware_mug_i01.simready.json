@@ -1,0 +1,592 @@
+{
+  "schema": 1,
+  "id": "kitchenware_mug_i01",
+  "title": "mug",
+  "size_m": [
+    0.08763,
+    0.09001,
+    0.12149
+  ],
+  "bounds": {
+    "min": [
+      -0.04381,
+      0.0,
+      -0.06075
+    ],
+    "max": [
+      0.04381,
+      0.09001,
+      0.06075
+    ]
+  },
+  "triangles": 6000,
+  "source_triangles": 18304,
+  "physics": {
+    "mass_kg": 1.2264,
+    "static_friction": 0.35,
+    "dynamic_friction": 0.3,
+    "restitution": 0.05,
+    "center_of_mass": [
+      -2e-05,
+      0.04825,
+      0.00692
+    ],
+    "source": "usd"
+  },
+  "solidity": 0.343,
+  "colliders": [
+    {
+      "type": "box",
+      "center": [
+        -0.03774,
+        0.04715,
+        -0.01822
+      ],
+      "half_extents": [
+        0.00607,
+        0.04286,
+        0.01822
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.02934,
+        0.05738,
+        -0.04253
+      ],
+      "half_extents": [
+        0.00982,
+        0.03263,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.02995,
+        0.05738,
+        0.00608
+      ],
+      "half_extents": [
+        0.01043,
+        0.03263,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        1e-05,
+        0.08146,
+        0.01822
+      ],
+      "half_extents": [
+        0.03271,
+        0.00855,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00128,
+        0.00607,
+        -0.01822
+      ],
+      "half_extents": [
+        0.03036,
+        0.00607,
+        0.03036
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -6e-05,
+        0.01802,
+        -0.04252
+      ],
+      "half_extents": [
+        0.03019,
+        0.00585,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.0267,
+        0.03997,
+        -0.03038
+      ],
+      "half_extents": [
+        0.00496,
+        0.02778,
+        0.00606
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.0277,
+        0.02424,
+        -0.01216
+      ],
+      "half_extents": [
+        0.00397,
+        0.01206,
+        0.01212
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00123,
+        0.01821,
+        0.00962
+      ],
+      "half_extents": [
+        0.03027,
+        0.00605,
+        0.00961
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00056,
+        0.05738,
+        -0.05467
+      ],
+      "half_extents": [
+        0.02964,
+        0.03263,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00087,
+        0.0486,
+        0.01822
+      ],
+      "half_extents": [
+        0.02993,
+        0.0243,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.03009,
+        0.04581,
+        -0.00327
+      ],
+      "half_extents": [
+        0.00156,
+        0.00878,
+        0.00326
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -9e-05,
+        0.01409,
+        -0.05079
+      ],
+      "half_extents": [
+        0.01668,
+        0.00975,
+        0.00219
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00013,
+        0.0062,
+        0.01444
+      ],
+      "half_extents": [
+        0.01604,
+        0.00594,
+        0.00229
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00659,
+        0.03055,
+        -0.04253
+      ],
+      "half_extents": [
+        0.02605,
+        0.00583,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.01571,
+        0.037,
+        0.00988
+      ],
+      "half_extents": [
+        0.0038,
+        0.01212,
+        0.00227
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.01494,
+        0.05315,
+        -0.04626
+      ],
+      "half_extents": [
+        0.00457,
+        0.01612,
+        0.00233
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.0,
+        0.07539,
+        0.03037
+      ],
+      "half_extents": [
+        0.01478,
+        0.01456,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00019,
+        0.03091,
+        0.03647
+      ],
+      "half_extents": [
+        0.00497,
+        0.00952,
+        0.01213
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -6e-05,
+        0.04936,
+        0.05467
+      ],
+      "half_extents": [
+        0.0051,
+        0.02352,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00055,
+        0.05927,
+        0.02431
+      ],
+      "half_extents": [
+        0.001,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -6e-05,
+        0.07317,
+        0.04252
+      ],
+      "half_extents": [
+        0.00494,
+        0.00829,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -4e-05,
+        0.07549,
+        0.05165
+      ],
+      "half_extents": [
+        0.00481,
+        0.00256,
+        0.00301
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.02392,
+        0.03658,
+        0.00608
+      ],
+      "half_extents": [
+        0.01218,
+        0.01186,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00492,
+        0.0298,
+        0.03649
+      ],
+      "half_extents": [
+        0.001,
+        0.00429,
+        0.01207
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.02329,
+        0.0486,
+        -0.04252
+      ],
+      "half_extents": [
+        0.01298,
+        0.01209,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.03108,
+        0.03643,
+        -0.03037
+      ],
+      "half_extents": [
+        0.00945,
+        0.02426,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.02997,
+        0.01815,
+        -0.01214
+      ],
+      "half_extents": [
+        0.00609,
+        0.00599,
+        0.01213
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.03292,
+        0.03643,
+        -0.00607
+      ],
+      "half_extents": [
+        0.00663,
+        0.0121,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.02992,
+        0.06932,
+        0.00608
+      ],
+      "half_extents": [
+        0.01048,
+        0.02069,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.02864,
+        0.07538,
+        -0.04253
+      ],
+      "half_extents": [
+        0.01053,
+        0.01462,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.03135,
+        0.0062,
+        -0.01731
+      ],
+      "half_extents": [
+        0.00226,
+        0.00594,
+        0.01658
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.03032,
+        0.01816,
+        0.00222
+      ],
+      "half_extents": [
+        0.00123,
+        0.00572,
+        0.00215
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.03582,
+        0.05738,
+        -0.01822
+      ],
+      "half_extents": [
+        0.00541,
+        0.03263,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.03591,
+        0.06935,
+        -0.00607
+      ],
+      "half_extents": [
+        0.00532,
+        0.02065,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.02994,
+        0.06608,
+        0.01302
+      ],
+      "half_extents": [
+        0.001,
+        0.0063,
+        0.001
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.037,
+        0.07548,
+        -0.03038
+      ],
+      "half_extents": [
+        0.00618,
+        0.01453,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.02966,
+        0.08533,
+        -0.04912
+      ],
+      "half_extents": [
+        0.001,
+        0.00421,
+        0.001
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.04252,
+        0.07484,
+        -0.01823
+      ],
+      "half_extents": [
+        0.00129,
+        0.0151,
+        0.00607
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.04238,
+        0.07647,
+        -0.00715
+      ],
+      "half_extents": [
+        0.00115,
+        0.01344,
+        0.00499
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "m_opaque__ceramic__mug_i01",
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": [
+        "albedo",
+        "metallic",
+        "roughness",
+        "normal"
+      ]
+    }
+  ],
+  "license": {
+    "id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "author": "NVIDIA",
+    "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/c87614185fef57102b9c9dc1d44b5fa7a2a5d844/kitchenware_mug_i01",
+    "package_id": "simready.hf.nvidia.simready-assets.kitchenware_mug_i01.2026.10.09_062322627023",
+    "changes": [
+      "converted from OpenUSD to glTF 2.0",
+      "textures reduced to 512 px where available, otherwise at most 512 px",
+      "parts merged, origin moved to the base, collision shapes generated"
+    ],
+    "attribution": "\"kitchenware_mug_i01\" by NVIDIA, from NVIDIA SimReady Assets, licensed under CC BY 4.0. Changes: converted from OpenUSD to glTF 2.0; textures reduced to 512 px where available, otherwise at most 512 px; parts merged, origin moved to the base, collision shapes generated."
+  }
+}

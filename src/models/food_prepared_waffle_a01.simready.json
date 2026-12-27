@@ -1,0 +1,397 @@
+{
+  "schema": 1,
+  "id": "food_prepared_waffle_a01",
+  "title": "waffle",
+  "size_m": [
+    0.16766,
+    0.02366,
+    0.1647
+  ],
+  "bounds": {
+    "min": [
+      -0.08383,
+      0.0,
+      -0.08235
+    ],
+    "max": [
+      0.08383,
+      0.02366,
+      0.08235
+    ]
+  },
+  "triangles": 6000,
+  "source_triangles": 16192,
+  "physics": {
+    "mass_kg": 0.7665,
+    "static_friction": 0.45,
+    "dynamic_friction": 0.4,
+    "restitution": 0.4,
+    "center_of_mass": [
+      0.00012,
+      0.01124,
+      -0.0003
+    ],
+    "source": "usd"
+  },
+  "solidity": 0.815,
+  "colliders": [
+    {
+      "type": "box",
+      "center": [
+        0.0,
+        0.00931,
+        0.0
+      ],
+      "half_extents": [
+        0.08383,
+        0.00931,
+        0.08235
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -6e-05,
+        0.02057,
+        -0.07151
+      ],
+      "half_extents": [
+        0.08064,
+        0.00194,
+        0.00779
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.07297,
+        0.02045,
+        0.00741
+      ],
+      "half_extents": [
+        0.00771,
+        0.00182,
+        0.0711
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00766,
+        0.02063,
+        -0.03575
+      ],
+      "half_extents": [
+        0.07285,
+        0.00201,
+        0.00929
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00777,
+        0.02115,
+        0.00148
+      ],
+      "half_extents": [
+        0.07282,
+        0.00252,
+        0.0093
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.0234,
+        0.02047,
+        0.03869
+      ],
+      "half_extents": [
+        0.0418,
+        0.00184,
+        0.00924
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00775,
+        0.02054,
+        0.07343
+      ],
+      "half_extents": [
+        0.07292,
+        0.00191,
+        0.00673
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.03808,
+        0.02048,
+        -0.0544
+      ],
+      "half_extents": [
+        0.0033,
+        0.00183,
+        0.00929
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.03795,
+        0.02022,
+        -0.01715
+      ],
+      "half_extents": [
+        0.00296,
+        0.00153,
+        0.00928
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.03827,
+        0.02041,
+        0.02012
+      ],
+      "half_extents": [
+        0.00332,
+        0.00163,
+        0.00926
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.03821,
+        0.02041,
+        0.05738
+      ],
+      "half_extents": [
+        0.00312,
+        0.00175,
+        0.00928
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.0009,
+        0.0203,
+        -0.0544
+      ],
+      "half_extents": [
+        0.0031,
+        0.0016,
+        0.00919
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00079,
+        0.02069,
+        -0.01723
+      ],
+      "half_extents": [
+        0.00321,
+        0.00201,
+        0.00922
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00042,
+        0.02031,
+        0.02009
+      ],
+      "half_extents": [
+        0.00293,
+        0.00167,
+        0.00929
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00115,
+        0.02041,
+        0.05739
+      ],
+      "half_extents": [
+        0.00323,
+        0.00176,
+        0.0092
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.04939,
+        0.02046,
+        0.03413
+      ],
+      "half_extents": [
+        0.03075,
+        0.00178,
+        0.0046
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.03804,
+        0.02057,
+        -0.05442
+      ],
+      "half_extents": [
+        0.00315,
+        0.00158,
+        0.00928
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.03796,
+        0.02013,
+        -0.01725
+      ],
+      "half_extents": [
+        0.00305,
+        0.00145,
+        0.00914
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.03812,
+        0.02045,
+        0.02012
+      ],
+      "half_extents": [
+        0.00333,
+        0.00169,
+        0.00925
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.05572,
+        0.02038,
+        0.04339
+      ],
+      "half_extents": [
+        0.02492,
+        0.00175,
+        0.00465
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.03713,
+        0.02043,
+        0.05737
+      ],
+      "half_extents": [
+        0.00338,
+        0.00165,
+        0.00928
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.07665,
+        0.02034,
+        -0.05444
+      ],
+      "half_extents": [
+        0.0039,
+        0.00147,
+        0.00928
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.07715,
+        0.02042,
+        -0.01711
+      ],
+      "half_extents": [
+        0.00371,
+        0.00178,
+        0.00927
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.0758,
+        0.02059,
+        0.0201
+      ],
+      "half_extents": [
+        0.00439,
+        0.00196,
+        0.00929
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.07653,
+        0.02055,
+        0.05725
+      ],
+      "half_extents": [
+        0.00417,
+        0.00184,
+        0.00915
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "m_opaque__organic__waffle_a01",
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": [
+        "albedo",
+        "metallic",
+        "roughness",
+        "normal"
+      ]
+    }
+  ],
+  "license": {
+    "id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "author": "NVIDIA",
+    "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/c87614185fef57102b9c9dc1d44b5fa7a2a5d844/food_prepared_waffle_a01",
+    "package_id": "simready.hf.nvidia.simready-assets.food_prepared_waffle_a01.2026.10.09_041502873378",
+    "changes": [
+      "converted from OpenUSD to glTF 2.0",
+      "textures reduced to 512 px where available, otherwise at most 512 px",
+      "parts merged, origin moved to the base, collision shapes generated"
+    ],
+    "attribution": "\"food_prepared_waffle_a01\" by NVIDIA, from NVIDIA SimReady Assets, licensed under CC BY 4.0. Changes: converted from OpenUSD to glTF 2.0; textures reduced to 512 px where available, otherwise at most 512 px; parts merged, origin moved to the base, collision shapes generated."
+  }
+}

@@ -1,0 +1,423 @@
+{
+  "schema": 1,
+  "id": "dishware_teaset_plate_ceramic_old_a01",
+  "title": "plate",
+  "size_m": [
+    0.15995,
+    0.0194,
+    0.15995
+  ],
+  "bounds": {
+    "min": [
+      -0.07997,
+      0.0,
+      -0.07997
+    ],
+    "max": [
+      0.07997,
+      0.0194,
+      0.07997
+    ]
+  },
+  "triangles": 6000,
+  "source_triangles": 28240,
+  "physics": {
+    "mass_kg": 1.0856,
+    "static_friction": 0.35,
+    "dynamic_friction": 0.3,
+    "restitution": 0.05,
+    "center_of_mass": [
+      -0.0,
+      0.00879,
+      0.0
+    ],
+    "source": "usd"
+  },
+  "solidity": 0.413,
+  "colliders": [
+    {
+      "type": "box",
+      "center": [
+        -0.0001,
+        0.00571,
+        0.0
+      ],
+      "half_extents": [
+        0.06916,
+        0.00571,
+        0.01142
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.06855,
+        0.01541,
+        -2e-05
+      ],
+      "half_extents": [
+        0.01142,
+        0.00398,
+        0.04567
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        2e-05,
+        0.00571,
+        -0.02856
+      ],
+      "half_extents": [
+        0.06766,
+        0.00571,
+        0.01713
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00012,
+        0.00571,
+        0.02855
+      ],
+      "half_extents": [
+        0.06779,
+        0.00571,
+        0.01712
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.04049,
+        0.01541,
+        -0.05141
+      ],
+      "half_extents": [
+        0.02483,
+        0.00398,
+        0.0057
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.04015,
+        0.0154,
+        0.0514
+      ],
+      "half_extents": [
+        0.02524,
+        0.00397,
+        0.0057
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.0001,
+        0.00747,
+        -0.05141
+      ],
+      "half_extents": [
+        0.05039,
+        0.00395,
+        0.0057
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -8e-05,
+        0.00747,
+        0.05141
+      ],
+      "half_extents": [
+        0.05079,
+        0.00395,
+        0.00571
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -8e-05,
+        0.0154,
+        -0.06283
+      ],
+      "half_extents": [
+        0.05535,
+        0.00396,
+        0.00569
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.05146,
+        0.01427,
+        -0.03062
+      ],
+      "half_extents": [
+        0.00566,
+        0.00281,
+        0.01505
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.05142,
+        0.01377,
+        0.03028
+      ],
+      "half_extents": [
+        0.00567,
+        0.00233,
+        0.01534
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00034,
+        0.01539,
+        0.06284
+      ],
+      "half_extents": [
+        0.0555,
+        0.00397,
+        0.00571
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00033,
+        0.00914,
+        -0.06278
+      ],
+      "half_extents": [
+        0.03777,
+        0.00226,
+        0.00563
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.0005,
+        0.00914,
+        0.06272
+      ],
+      "half_extents": [
+        0.03803,
+        0.00227,
+        0.0056
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00011,
+        0.01549,
+        -0.07426
+      ],
+      "half_extents": [
+        0.0411,
+        0.0039,
+        0.00571
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.04135,
+        0.01208,
+        -0.04177
+      ],
+      "half_extents": [
+        0.00419,
+        0.001,
+        0.00392
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.04113,
+        0.01222,
+        0.04023
+      ],
+      "half_extents": [
+        0.00455,
+        0.001,
+        0.00541
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        3e-05,
+        0.01549,
+        0.07426
+      ],
+      "half_extents": [
+        0.04103,
+        0.0039,
+        0.00571
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00052,
+        0.0112,
+        -0.06876
+      ],
+      "half_extents": [
+        0.00722,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00037,
+        0.01121,
+        0.06877
+      ],
+      "half_extents": [
+        0.00723,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.04029,
+        0.01542,
+        -0.05141
+      ],
+      "half_extents": [
+        0.0251,
+        0.00397,
+        0.00571
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.04044,
+        0.01541,
+        0.05141
+      ],
+      "half_extents": [
+        0.02488,
+        0.00398,
+        0.0057
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.05457,
+        0.01542,
+        -0.03998
+      ],
+      "half_extents": [
+        0.01762,
+        0.00398,
+        0.00571
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.05392,
+        0.01542,
+        0.04
+      ],
+      "half_extents": [
+        0.01827,
+        0.00397,
+        0.0057
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.0631,
+        0.01542,
+        -0.02287
+      ],
+      "half_extents": [
+        0.01594,
+        0.00398,
+        0.01137
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.06296,
+        0.01541,
+        0.02284
+      ],
+      "half_extents": [
+        0.01618,
+        0.00398,
+        0.01141
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.06874,
+        0.01541,
+        -1e-05
+      ],
+      "half_extents": [
+        0.01123,
+        0.00396,
+        0.01141
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "m_opaque__ceramic__white_glossy_a01",
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": [
+        "albedo",
+        "metallic",
+        "roughness",
+        "normal"
+      ]
+    }
+  ],
+  "license": {
+    "id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "author": "NVIDIA",
+    "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/c87614185fef57102b9c9dc1d44b5fa7a2a5d844/dishware_teaset_plate_ceramic_old_a01",
+    "package_id": "simready.hf.nvidia.simready-assets.dishware_teaset_plate_ceramic_old_a01.2026.11.05_042919014215",
+    "changes": [
+      "converted from OpenUSD to glTF 2.0",
+      "textures reduced to 512 px where available, otherwise at most 512 px",
+      "parts merged, origin moved to the base, collision shapes generated"
+    ],
+    "attribution": "\"dishware_teaset_plate_ceramic_old_a01\" by NVIDIA, from NVIDIA SimReady Assets, licensed under CC BY 4.0. Changes: converted from OpenUSD to glTF 2.0; textures reduced to 512 px where available, otherwise at most 512 px; parts merged, origin moved to the base, collision shapes generated."
+  }
+}

@@ -1,0 +1,568 @@
+{
+  "schema": 1,
+  "id": "kitchenware_kettle_p01",
+  "title": "kettle",
+  "size_m": [
+    0.19965,
+    0.24984,
+    0.25153
+  ],
+  "bounds": {
+    "min": [
+      -0.09983,
+      0.0,
+      -0.12577
+    ],
+    "max": [
+      0.09983,
+      0.24984,
+      0.12577
+    ]
+  },
+  "triangles": 6000,
+  "source_triangles": 50328,
+  "physics": {
+    "mass_kg": 0.4563,
+    "static_friction": 0.61,
+    "dynamic_friction": 0.47,
+    "restitution": 0.1,
+    "center_of_mass": [
+      -9e-05,
+      0.11252,
+      -0.01869
+    ],
+    "source": "usd"
+  },
+  "solidity": 0.71,
+  "colliders": [
+    {
+      "type": "box",
+      "center": [
+        -0.00101,
+        0.05388,
+        0.02695
+      ],
+      "half_extents": [
+        0.09882,
+        0.05388,
+        0.06288
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        6e-05,
+        0.11661,
+        0.02695
+      ],
+      "half_extents": [
+        0.08995,
+        0.00879,
+        0.04491
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        7e-05,
+        0.05537,
+        -0.04492
+      ],
+      "half_extents": [
+        0.07824,
+        0.05238,
+        0.00898
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        6e-05,
+        0.05548,
+        0.09882
+      ],
+      "half_extents": [
+        0.07658,
+        0.05226,
+        0.00898
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -9e-05,
+        0.11648,
+        -0.02697
+      ],
+      "half_extents": [
+        0.07717,
+        0.00856,
+        0.00896
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00031,
+        0.1167,
+        0.08086
+      ],
+      "half_extents": [
+        0.07607,
+        0.00874,
+        0.00897
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00014,
+        0.05762,
+        -0.06288
+      ],
+      "half_extents": [
+        0.05969,
+        0.05015,
+        0.00898
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -3e-05,
+        0.05792,
+        0.11678
+      ],
+      "half_extents": [
+        0.05669,
+        0.04985,
+        0.00898
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        1e-05,
+        0.11677,
+        -0.04492
+      ],
+      "half_extents": [
+        0.06265,
+        0.00896,
+        0.00898
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.0003,
+        0.11681,
+        0.09882
+      ],
+      "half_extents": [
+        0.06165,
+        0.00889,
+        0.00898
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00093,
+        0.13485,
+        0.02694
+      ],
+      "half_extents": [
+        0.0628,
+        0.00888,
+        0.0449
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00074,
+        0.11413,
+        -0.05923
+      ],
+      "half_extents": [
+        0.04013,
+        0.00624,
+        0.00532
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00057,
+        0.11326,
+        0.1119
+      ],
+      "half_extents": [
+        0.0358,
+        0.00545,
+        0.00408
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -6e-05,
+        0.13237,
+        -0.02696
+      ],
+      "half_extents": [
+        0.04579,
+        0.0064,
+        0.00897
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00026,
+        0.13186,
+        0.08078
+      ],
+      "half_extents": [
+        0.0432,
+        0.00569,
+        0.00883
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00022,
+        0.06467,
+        -0.08085
+      ],
+      "half_extents": [
+        0.02513,
+        0.04313,
+        0.00898
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00025,
+        0.10752,
+        -0.09882
+      ],
+      "half_extents": [
+        0.01276,
+        0.05353,
+        0.00898
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00025,
+        0.14079,
+        -0.11679
+      ],
+      "half_extents": [
+        0.01303,
+        0.01479,
+        0.00897
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -9e-05,
+        0.13357,
+        -0.04377
+      ],
+      "half_extents": [
+        0.01521,
+        0.00738,
+        0.00781
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00048,
+        0.15259,
+        0.02603
+      ],
+      "half_extents": [
+        0.02082,
+        0.00886,
+        0.02064
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        5e-05,
+        0.16616,
+        0.02701
+      ],
+      "half_extents": [
+        0.01098,
+        0.00281,
+        0.0089
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00024,
+        0.04997,
+        -0.09462
+      ],
+      "half_extents": [
+        0.0091,
+        0.0039,
+        0.00472
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00043,
+        0.09828,
+        -0.10835
+      ],
+      "half_extents": [
+        0.00543,
+        0.02674,
+        0.001
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00025,
+        0.11657,
+        -0.08845
+      ],
+      "half_extents": [
+        0.00862,
+        0.00863,
+        0.00137
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.0004,
+        0.12635,
+        -0.0897
+      ],
+      "half_extents": [
+        0.001,
+        0.001,
+        0.001
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00026,
+        0.18822,
+        0.09779
+      ],
+      "half_extents": [
+        0.00823,
+        0.06151,
+        0.00796
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        -0.00025,
+        0.19713,
+        -0.0436
+      ],
+      "half_extents": [
+        0.00822,
+        0.05271,
+        0.0076
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        6e-05,
+        0.16639,
+        0.01638
+      ],
+      "half_extents": [
+        0.00749,
+        0.00253,
+        0.00157
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00032,
+        0.16641,
+        0.03631
+      ],
+      "half_extents": [
+        0.00359,
+        0.00254,
+        0.001
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        1e-05,
+        0.23516,
+        0.02695
+      ],
+      "half_extents": [
+        0.00463,
+        0.01137,
+        0.06287
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00823,
+        0.20282,
+        -0.04816
+      ],
+      "half_extents": [
+        0.001,
+        0.02079,
+        0.00149
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.00824,
+        0.20409,
+        0.1016
+      ],
+      "half_extents": [
+        0.001,
+        0.02196,
+        0.0011
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.06283,
+        0.12849,
+        0.02608
+      ],
+      "half_extents": [
+        0.001,
+        0.0023,
+        0.01472
+      ]
+    },
+    {
+      "type": "box",
+      "center": [
+        0.09882,
+        0.05764,
+        0.02585
+      ],
+      "half_extents": [
+        0.00101,
+        0.03178,
+        0.01984
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "m_opaque__metal__kettle_p01",
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": [
+        "albedo",
+        "metallic",
+        "roughness",
+        "normal"
+      ]
+    },
+    {
+      "name": "m_opaque__wood__kettle_p01",
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": [
+        "albedo",
+        "metallic",
+        "roughness",
+        "normal"
+      ]
+    },
+    {
+      "name": "m_opaque__metal__kettle_p01.001",
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": [
+        "albedo",
+        "metallic",
+        "roughness",
+        "normal"
+      ]
+    },
+    {
+      "name": "m_opaque__wood__kettle_p01.001",
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": [
+        "albedo",
+        "metallic",
+        "roughness",
+        "normal"
+      ]
+    }
+  ],
+  "license": {
+    "id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "author": "NVIDIA",
+    "source": "https://huggingface.co/datasets/nvidia/simready-assets/tree/c87614185fef57102b9c9dc1d44b5fa7a2a5d844/kitchenware_kettle_p01",
+    "package_id": "simready.hf.nvidia.simready-assets.kitchenware_kettle_p01.2026.10.09_062036651813",
+    "changes": [
+      "converted from OpenUSD to glTF 2.0",
+      "textures reduced to 512 px where available, otherwise at most 512 px",
+      "parts merged, origin moved to the base, collision shapes generated"
+    ],
+    "attribution": "\"kitchenware_kettle_p01\" by NVIDIA, from NVIDIA SimReady Assets, licensed under CC BY 4.0. Changes: converted from OpenUSD to glTF 2.0; textures reduced to 512 px where available, otherwise at most 512 px; parts merged, origin moved to the base, collision shapes generated."
+  }
+}
